@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: royalblue;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.songo{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    width: 50%;
+    background-color: royalblue;
+    border-radius: 10px;
+    box-shadow: 0 0 5px 0 aliceblue;
+    gap: 20px;
+    position: absolute;
+    top: 30vh;
+}
+.songo button{
+    height: auto;
+    padding: 15px 10px;
+    outline: none;
+    border: none;
+    background-color: royalblue;
+    box-shadow: 0 0 5px 0;
+    border-radius: 5px;
+    color: aliceblue;
+}
+.song-1{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.song-1 input{
+    height: auto;
+    width: 60%;
+    padding: 15px 10px;
+    background-color: transparent;
+    outline: none;
+    border: none; 
+    box-shadow: 0 0 4px 0;
+    color: aliceblue;
+}
+
+
+.song-2{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.song-2 input{
+    height: auto;
+    width: 80%;
+    padding: 15px 10px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    box-shadow: 0 0 4px 0;
+    color: aliceblue;
+}
+.titi:hover{
+    background-color: aliceblue;
+    color: royalblue;
+    cursor: pointer;
+}
+@media (max-width: 1023.33px) {
+    .songo{
+        width: 70%;
+    }
+}
+@media (max-width: 960px) {
+    .songo{
+        width: 80%;
+        padding: 20px 10px;
+    }
+    .song-1 input{
+        width: 60%;
+    }
+    .song-2 input{
+        width: 80%;
+    }
+    .song-1{
+        display: flex;
+        gap: 5px;
+    }
+}
+@media (max-width: 750px) {
+    .songo{
+        width: 90%;
+        padding: 20px 10px;
+    }
+    .song-1 input{
+        width: 60%;
+    }
+    .song-2 input{
+        width: 80%;
+    }
+    .song-1{
+        display: flex;
+        gap: 5px;
+    }
+    .songo button{
+        padding: 5px;
+    }
+}
+@media (max-width: 620px) {
+    .songo{
+        width: 90%;
+        padding: 20px 10px;
+    }
+    .song-1 input{
+        width: 60%;
+    }
+    .song-2 input{
+        width: 80%;
+    }
+    .song-1{
+        display: flex;
+        gap: 5px;
+    }
+    .songo button{
+        padding: 5px;
+        font-size: 12px;
+    }
+}
+@media (max-width: 560px) {
+    .songo{
+        width: 90%;
+        padding: 20px 10px;
+    }
+    .song-1 input{
+        width: 55%;
+    }
+    .song-2 input{
+        width: 80%;
+    }
+    .song-1{
+        display: flex;
+        gap: 5px;
+    }
+    .songo button{
+        padding: 5px;
+        font-size: 12px;
+    }
+}
+@media (max-width: 530px) {
+    .songo{
+        width: 90%;
+        padding: 20px 10px;
+    }
+    .song-1 input{
+        width: 50%;
+    }
+    .song-2 input{
+        width: 75%;
+    }
+    .song-1{
+        display: flex;
+        gap: 5px;
+    }
+    .songo button{
+        padding: 5px;
+        font-size: 12px;
+    }
+}
+@media (max-width: 460px) {
+    .songo{
+        width: 90%;
+        padding: 20px 10px;
+    }
+    .song-1 input{
+        width: 50%;
+    }
+    .song-2 input{
+        width: 75%;
+    }
+    .song-1{
+        display: flex;
+        gap: 5px;
+    }
+    .songo button{
+        padding: 5px;
+        font-size: 10px;
+    }
+} 
+@media (max-width: 400px) {
+    .songo{
+        width: 90%;
+        padding: 20px 10px;
+    }
+    .song-1 input{
+        width: 45%;
+    }
+    .song-2 input{
+        width: 70%;
+    }
+    .song-1{
+        display: flex;
+        gap: 5px;
+    }
+    .songo button{
+        padding: 5px;
+        font-size: 10px;
+    }
+}
+@media (max-width: 360px) {
+    .songo button{
+        padding: 5px;
+        font-size: 8px;
+    }
+}

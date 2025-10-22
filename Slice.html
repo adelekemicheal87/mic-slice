@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slice</title>
+    <link rel="stylesheet" href="Slice.css">
+</head>
+<body>
+
+    <div class="songo">
+    <span class="song-1">    
+    <input type="text" id="silly">
+    <button onclick="add()" class="titi"><h4>Add Member</h4></button>
+    <button onclick="dele()" class="titi"><h4>Delete Member</h4></button>
+    </span>
+
+    <span class="song-2">
+    <input type="number" id="second">
+    <button onclick="result()" class="titi"><h4>Delete Index</h4></button>
+    </span>
+    </div>
+
+</body>
+</html>
+<script>
+
+    let input = document.getElementById('silly')
+    let arr = []
+
+    function add() {
+        arr.push(input.value.trim())
+        console.log(arr);
+    }
+
+    function dele() {
+        arr.pop(input.value.trim())
+        console.log(arr);
+    }
+    
+
+
+    function result() {
+        let sec = document.getElementById('second')
+        if (sec.value.trim() === '') {
+            alert('Input a number')
+        } else {
+           arr.splice(sec.value.trim(), 1 )
+        console.log(arr); 
+        }
+        
+        
+    }
+
+</script>
